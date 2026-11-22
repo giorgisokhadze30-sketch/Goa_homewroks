@@ -19,4 +19,4 @@ console.log(OnlyString)
 const name = ["Luka", "Lika", "Giorgi", "Nika"]
 
 
-const startswithL = name.findIndex(letter => {return letter[0] === L})
+const startswithL = name.findIndex(letter => {return letter[0] === "L"})

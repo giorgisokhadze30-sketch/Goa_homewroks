@@ -33,3 +33,5 @@ while(currentFruit !== "cherry"){
     currentFruit = fruits[index];
     console.log(`Current fruit: ${currentFruit}`);
 }
+
+
